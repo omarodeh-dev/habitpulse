@@ -1,0 +1,277 @@
+{
+  "app": {
+    "name": "HabitPulse"
+  },
+  "common": {
+    "cancel": "Cancel",
+    "close": "Close",
+    "retry": "Retry",
+    "save": "Save changes",
+    "select": "Select…"
+  },
+  "nav": {
+    "label": "Main",
+    "dashboard": "Dashboard",
+    "habits": "Habits",
+    "profile": "Profile"
+  },
+  "header": {
+    "signOut": "Sign out",
+    "switchLanguage": "Switch language"
+  },
+  "auth": {
+    "title": "Welcome back",
+    "subtitle": "Sign in to keep your streaks going.",
+    "email": "Email",
+    "password": "Password",
+    "submit": "Sign in",
+    "invalidCredentials": "That email and password don't match our demo account.",
+    "demoHint": "Demo account: {{email}} / {{password}}"
+  },
+  "validation": {
+    "required": "This field is required.",
+    "email": "Enter a valid email address.",
+    "integer": "Use a whole number.",
+    "nameLength": "Name must be 2–60 characters.",
+    "ageRange": "Age must be between 13 and 100.",
+    "heightRange": "Height must be between 100 and 250 cm.",
+    "weightRange": "Weight must be between 30 and 300 kg.",
+    "habitNameLength": "Keep the name under 80 characters.",
+    "notesLength": "Notes can be up to 500 characters.",
+    "targetRange": "Pick between 1 and 7 days.",
+    "imageType": "Please choose an image file.",
+    "imageSize": "Images must be 5 MB or smaller.",
+    "customGoalLength": "Keep your goal under 60 characters."
+  },
+  "onboarding": {
+    "title": "Set up your profile",
+    "editTitle": "Edit your profile",
+    "stepOf": "Step {{current}} of {{total}}",
+    "steps": {
+      "basic": "Basic details",
+      "metrics": "Body & goal",
+      "avatar": "Avatar & review"
+    },
+    "fullName": "Full name",
+    "age": "Age",
+    "gender": "Gender",
+    "genders": {
+      "male": "Male",
+      "female": "Female"
+    },
+    "height": "Height (cm)",
+    "weight": "Weight (kg)",
+    "goal": "Primary goal",
+    "uploadAvatar": "Upload photo",
+    "removeAvatar": "Remove",
+    "avatarHint": "JPG, PNG or WebP, up to 5 MB. Optional.",
+    "review": "Review your details",
+    "back": "Back",
+    "next": "Next",
+    "submit": "Finish setup",
+    "update": "Save profile",
+    "customGoal": "Your goal"
+  },
+  "goals": {
+    "buildRoutine": "Build a daily routine",
+    "improveFitness": "Improve fitness",
+    "loseWeight": "Lose weight",
+    "reduceStress": "Reduce stress",
+    "learnSkills": "Learn new skills",
+    "sleepBetter": "Sleep better",
+    "other": "Other (write your own)"
+  },
+  "categories": {
+    "health": "Health",
+    "learning": "Learning",
+    "fitness": "Fitness",
+    "mindfulness": "Mindfulness",
+    "productivity": "Productivity"
+  },
+  "dashboard": {
+    "greeting": "Hello, {{name}} 👋",
+    "statsLabel": "Key metrics",
+    "stats": {
+      "active": "Active habits",
+      "today": "Done today",
+      "todayDetail": "{{completed}} of {{total}} habits",
+      "bestStreak": "Best current streak",
+      "days_one": "{{count}} day",
+      "days_other": "{{count}} days",
+      "monthlyRate": "Monthly completion"
+    },
+    "profile": {
+      "height": "Height",
+      "heightValue": "{{value}} cm",
+      "weight": "Weight",
+      "weightValue": "{{value}} kg",
+      "goal": "Goal",
+      "edit": "Edit profile"
+    },
+    "charts": {
+      "trend": "Last 14 days",
+      "trendLabel": "Bar chart of daily completion percentage for the last 14 days",
+      "completion": "Completion",
+      "categories": "Completions by category (30 days)",
+      "categoriesLabel": "Donut chart of completions per habit category over the last 30 days",
+      "empty": "No completions yet."
+    },
+    "empty": "No habits yet",
+    "emptyHint": "Create your first habit or load sample data to explore the dashboard."
+  },
+  "quote": {
+    "title": "Daily motivation",
+    "refresh": "Show another quote",
+    "error": "Couldn't load a quote right now."
+  },
+  "heatmap": {
+    "title": "Activity",
+    "range": "Date range",
+    "days_one": "{{count}} day",
+    "days_other": "{{count}} days",
+    "detail": "{{completed}} of {{total}} habits ({{percent}}%)",
+    "noHabits": "no habits tracked",
+    "less": "Less",
+    "more": "More"
+  },
+  "habits": {
+    "title": "Habits",
+    "new": "New habit",
+    "newTitle": "Create a habit",
+    "editTitle": "Edit habit",
+    "create": "Create habit",
+    "empty": "You have no habits yet",
+    "emptyHint": "Start with one small habit, or load sample data with 30 days of history.",
+    "noMatch": "No habits match your filters.",
+    "noArchived": "No archived habits match your filters.",
+    "streak_one": "{{count}}-day streak",
+    "streak_other": "{{count}}-day streak",
+    "longest_one": "Best: {{count}} day",
+    "longest_other": "Best: {{count}} days",
+    "weekProgress": "{{done}}/{{target}} this week",
+    "targetValue_one": "{{count}} day a week",
+    "targetValue_other": "{{count}} days a week",
+    "deleteTitle": "Delete habit?",
+    "deleteBody": "\"{{name}}\" and its whole history will be permanently deleted.",
+    "form": {
+      "name": "Name",
+      "category": "Category",
+      "color": "Color",
+      "weeklyTarget": "Weekly target",
+      "notes": "Notes (optional)",
+      "notesPlaceholder": "When, where or why you do it…",
+      "suggest": "Suggest",
+      "suggestError": "Couldn't fetch a suggestion. Try again."
+    },
+    "colors": {
+      "indigo": "Indigo",
+      "emerald": "Emerald",
+      "sky": "Sky",
+      "amber": "Amber",
+      "rose": "Rose",
+      "violet": "Violet"
+    },
+    "actions": {
+      "askAi": "Ask AI",
+      "edit": "Edit",
+      "archive": "Archive",
+      "restore": "Restore",
+      "delete": "Delete"
+    }
+  },
+  "filters": {
+    "search": "Search habits",
+    "category": "Category",
+    "allCategories": "All categories",
+    "status": "Habit status",
+    "active": "Active",
+    "archived": "Archived"
+  },
+  "board": {
+    "title": "This week",
+    "habit": "Habit",
+    "toggle": "{{habit}}, {{date}}",
+    "future": "You can't complete future days.",
+    "beforeStart": "This habit didn't exist yet.",
+    "archived": "Archived habits can't be updated.",
+    "backfill": "Fill in earlier days",
+    "backfillHint": "Lets you tick days before a habit was created. Its start date moves back to the earliest day you tick."
+  },
+  "data": {
+    "loadSample": "Load sample data",
+    "reset": "Reset all data",
+    "sampleTitle": "Load sample data?",
+    "sampleBody": "This replaces your current habits and history with 6 sample habits and 30 days of history.",
+    "sampleConfirm": "Load sample data",
+    "resetTitle": "Reset all data?",
+    "resetBody": "This permanently deletes all your habits and their history, and clears your filters. Your profile and sign-in are kept.",
+    "resetConfirm": "Reset everything",
+    "samples": {
+      "water": {
+        "name": "Drink 8 glasses of water",
+        "notes": ""
+      },
+      "reading": {
+        "name": "Read 20 pages",
+        "notes": "Non-fiction before bed."
+      },
+      "running": {
+        "name": "Morning run",
+        "notes": "5 km at an easy pace."
+      },
+      "meditation": {
+        "name": "10-minute meditation",
+        "notes": ""
+      },
+      "planning": {
+        "name": "Plan tomorrow",
+        "notes": "Top three tasks only."
+      },
+      "stretching": {
+        "name": "Stretch for 10 minutes",
+        "notes": ""
+      }
+    }
+  },
+  "coach": {
+    "title": "AI coach: {{habit}}",
+    "intro": "Ask about this habit. The coach only sees this habit and its last 30 days.",
+    "analyze": "Analyze this habit",
+    "analyzePrompt": "Analyze this habit's last 30 days. What patterns do you see, and what are 3 specific things I can do next week?",
+    "suggestedTitle": "Suggested questions",
+    "suggestions": {
+      "consistency": "How can I be more consistent?",
+      "missedDays": "Why do I keep missing days?",
+      "nextWeek": "Make me a realistic plan for next week.",
+      "motivation": "Give me a quick motivation boost."
+    },
+    "placeholder": "Ask the coach…",
+    "send": "Send",
+    "thinking": "Coach is thinking…",
+    "privacy": "Chats stay in this tab only and are cleared when you close the panel.",
+    "errors": {
+      "missingKey": "No AI key is configured. Add VITE_AI_API_KEY to your .env file and restart the dev server.",
+      "invalidKey": "The AI key was rejected. Check VITE_AI_API_KEY in your .env file.",
+      "rateLimit": "The AI service is rate-limiting requests. Wait a moment and retry.",
+      "network": "Couldn't reach the AI service. Check your connection and retry.",
+      "badResponse": "The AI service sent an unexpected response. Try again.",
+      "unknown": "Something went wrong talking to the AI service."
+    }
+  },
+  "errors": {
+    "title": "Something went wrong",
+    "body": "An unexpected error stopped this page. Your data is safe in this browser.",
+    "reload": "Back to dashboard"
+  },
+  "profilePage": {
+    "title": "Your profile",
+    "edit": "Edit profile",
+    "cancelEdit": "Cancel",
+    "dangerTitle": "Delete account",
+    "dangerBody": "Permanently deletes your profile, habits and history, and signs you out.",
+    "deleteAccount": "Delete account",
+    "deleteTitle": "Delete your account?",
+    "deleteBody": "This permanently deletes your profile, all habits and their history, and signs you out. This can’t be undone.",
+    "deleteConfirm": "Yes, delete my account"
+  }
+}

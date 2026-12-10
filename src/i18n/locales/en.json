@@ -248,6 +248,7 @@
     "placeholder": "Ask the coach…",
     "send": "Send",
     "thinking": "Coach is thinking…",
+    "outOfScope": "I'm a life coach, not an agent that you can rely on to solve your problems. Thanks for understanding.",
     "privacy": "Chats stay in this tab only and are cleared when you close the panel.",
     "errors": {
       "missingKey": "No AI key is configured. Add VITE_AI_API_KEY to your .env file and restart the dev server.",
